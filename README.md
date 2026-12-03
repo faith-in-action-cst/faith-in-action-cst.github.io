@@ -19,8 +19,6 @@ The site connects the Bible and Church teaching to everyday student life through
 - Kwan, Danes
 - Shi, Lijian
 
-Section: (add your section here)
-
 ## Sources
 Bible passages, the Catechism of the Catholic Church, *Gaudium et Spes*, the Compendium of the Social Doctrine of the Church, the USCCB and the De La Salle–College of Saint Benilde website. The full list with links is in the References section of the Learn page.
 
