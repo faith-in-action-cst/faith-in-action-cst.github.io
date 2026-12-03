@@ -8,9 +8,9 @@ A website made for our final course project in **Faith in Action: Bible and the 
 The site connects the Bible and Church teaching to everyday student life through three principles of Catholic Social Teaching: human dignity, the common good and solidarity. It also shows how these link to the Benildean values of Faith, Service and Communion in Mission.
 
 ## Pages
-- **Home** (`index.html`): introduction, purpose and overview
-- **Learn** (`learn.html`): Bible passages, Catechism teaching, real-life examples and the References section
-- **Reflect** (`reflect.html`): our team's reflections, key takeaways, a randomized quiz and a private reflection corner
+- **Home**: introduction, purpose and overview
+- **Learn**: Bible passages, Catechism teaching, real-life examples and the References section
+- **Reflect**: our team's reflections, key takeaways, a randomized quiz and a private reflection corner
 
 ## Our team
 - Umali, Lorenzo
