@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://faith-in-action-cst.github.io/sitemap.xml
